@@ -1,4 +1,4 @@
-# Tint (tint)
+# Tint
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,173 +66,126 @@
 
 Tint is an embedded protection / insurance-as-a-service infrastructure provider whose Hermes platform lets tech platforms launch and operate embedded insurance programs. The Tint API v2 exposes programmatic quoting, binding, policy lifecycle management, endorsements, claims, payments, and webhooks under a single Bearer-authenticated REST surface at https://api.tint.ai/v2.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/tint/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/tint/refs/heads/main/apis.yml)
+**Areas:** Insurance · Embedded Insurance · Insurtech · Insurance As A Service · Protection
 
-## Tags
+## Tint on APIs.io
 
-- Insurance
-- Embedded Insurance
-- InsurTech
-- Insurance as a Service
-- Protection
+Everything profiled for Tint is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tint/](https://apis.io/providers/tint/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (6)
 
-- **Created:** 2026-06-25
-- **Modified:** 2026-06-25
+- [Tint Claims API](https://apis.io/apis/tint/tint-claims-api/) — Claims handling from FNOL through settlement.
+- [Tint Decisions API](https://apis.io/apis/tint/tint-decisions-api/) — Decision Engine decisions and Score Module scores.
+- [Tint Policies API](https://apis.io/apis/tint/tint-policies-api/) — Policy lifecycle and endorsements.
+- [Tint Programs API](https://apis.io/apis/tint/tint-programs-api/) — Insurance products (programs) and plans.
+- [Tint Questionnaires API](https://apis.io/apis/tint/tint-questionnaires-api/) — Questionnaire definitions attached to policies.
+- [Tint Quotes API](https://apis.io/apis/tint/tint-quotes-api/) — Rated plan quotes for a policy.
 
-## APIs
+### Published properties
 
-### Tint Programs API
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-Lists the embedded insurance products (programs) configured for an account and the plans available within each product, the building blocks platforms quote and bind policies against.
+#### Agentic access (1)
 
-- **Human URL:** [https://docs.tint.ai](https://docs.tint.ai)
-- **Base URL:** `https://api.tint.ai/v2`
+Which operations an agent can call, which act, and which need a human in the loop.
 
-#### Tags
+- [Tint Agentic Access](https://apis.io/agentic-access/tint/tint-agentic-access/)
 
-- Programs
-- Insurance Products
-- Plans
+#### Collections (7)
 
-#### Properties
+Postman and Open Collection request collections.
 
-- [Documentation](https://docs.tint.ai)
-- [OpenAPI](openapi/tint-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tint.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tint.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Tint API](https://apis.io/collections/tint/open-tint/)
+- [Tint Claims API](https://apis.io/collections/tint/open-tint-claims-api/)
+- [Tint Claims Decisions API](https://apis.io/collections/tint/open-tint-decisions-api/)
+- [Tint Claims Policies API](https://apis.io/collections/tint/open-tint-policies-api/)
+- [Tint Claims Programs API](https://apis.io/collections/tint/open-tint-programs-api/)
+- [Tint Claims Questionnaires API](https://apis.io/collections/tint/open-tint-questionnaires-api/)
+- [Tint Claims Quotes API](https://apis.io/collections/tint/open-tint-quotes-api/)
 
-### Tint Quotes API
+#### Security (2)
 
-Retrieves rated plan quotes for a policy via the Rating Engine. Coverage details are returned inline within quotes rather than as a standalone resource.
+Authentication, trust centre, and vulnerability disclosure.
 
-- **Human URL:** [https://docs.tint.ai](https://docs.tint.ai)
-- **Base URL:** `https://api.tint.ai/v2`
+- [Tint Authentication](https://apis.io/security/tint/tint-authentication/)
+- [Tint Domain Security](https://apis.io/security/tint/tint-domain-security/)
 
-#### Tags
+#### Plans and pricing (1)
 
-- Quotes
-- Rating
-- Coverages
+Published plans, tiers and prices.
 
-#### Properties
+- [Tint Plans Pricing](https://apis.io/plans/tint/tint-plans-pricing/)
 
-- [Documentation](https://docs.tint.ai)
-- [OpenAPI](openapi/tint-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tint.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tint.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Rate limits (1)
 
-### Tint Policies API
+Published request limits.
 
-Full policy lifecycle - create, retrieve, update, issue, report usage, record payment, cancel, and void - plus endorsement workflows for mid-term changes with their own quote and decision sub-resources.
+- [Tint Rate Limits](https://apis.io/rate-limits/tint/tint-rate-limits/)
 
-- **Human URL:** [https://docs.tint.ai](https://docs.tint.ai)
-- **Base URL:** `https://api.tint.ai/v2`
+#### FinOps (1)
 
-#### Tags
+What the API costs to run, by operation.
 
-- Policies
-- Endorsements
-- Lifecycle
+- [Tint Finops](https://apis.io/finops/tint/tint-finops/)
 
-#### Properties
+## Where to find this API
 
-- [Documentation](https://docs.tint.ai)
-- [OpenAPI](openapi/tint-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tint.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tint.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-### Tint Claims API
-
-End-to-end claims handling from first notice of loss through receive, review, approve, settle, deny, or withdraw, with notes, document upload URLs, and claim payments.
-
-- **Human URL:** [https://docs.tint.ai](https://docs.tint.ai)
-- **Base URL:** `https://api.tint.ai/v2`
-
-#### Tags
-
-- Claims
-- FNOL
-- Payments
-
-#### Properties
-
-- [Documentation](https://docs.tint.ai)
-- [OpenAPI](openapi/tint-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tint.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tint.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Tint Decisions API
-
-Calculates and retrieves Decision Engine decisions and Score Module scores for a policy, enforcing the business rules that drive underwriting and pricing.
-
-- **Human URL:** [https://docs.tint.ai](https://docs.tint.ai)
-- **Base URL:** `https://api.tint.ai/v2`
-
-#### Tags
-
-- Decision Engine
-- Underwriting
-- Scores
-
-#### Properties
-
-- [Documentation](https://docs.tint.ai)
-- [OpenAPI](openapi/tint-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tint.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tint.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Tint Questionnaires API
-
-Retrieves the questionnaire definition attached to a policy by slug, used to collect the underwriting and rating data a program requires.
-
-- **Human URL:** [https://docs.tint.ai](https://docs.tint.ai)
-- **Base URL:** `https://api.tint.ai/v2`
-
-#### Tags
-
-- Questionnaires
-- Data Collection
-
-#### Properties
-
-- [Documentation](https://docs.tint.ai)
-- [OpenAPI](openapi/tint-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tint.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tint.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Tint Webhooks API
-
-Real-time event notifications for the policy lifecycle (CREATED, ISSUED, CANCELLED, ENDORSED, RENEWED, PAYMENT, USAGE_REPORTED, VOID) and claims (CREATED, APPROVED, SETTLED, DENIED, payment events, and more) with retry and delivery assurance.
-
-- **Human URL:** [https://docs.tint.ai/webhooks](https://docs.tint.ai/webhooks)
-- **Base URL:** `https://api.tint.ai/v2`
-
-#### Tags
-
-- Webhooks
-- Events
-- Notifications
-
-#### Properties
-
-- [Documentation](https://docs.tint.ai/webhooks)
-- [OpenAPI](openapi/tint-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tint.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tint.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [GitHub Organization](https://github.com/tint-ai)
-- [LinkedIn](https://www.linkedin.com/company/tint-ai)
 - [Website](https://www.tint.ai)
 - [Documentation](https://docs.tint.ai)
-- [Plans](plans/tint-plans-pricing.yml)
-- [Rate Limits](rate-limits/tint-rate-limits.yml)
-- [Fin Ops](finops/tint-finops.yml)
+- [Blog](https://www.tint.ai/blog)
+- [GitHub](https://github.com/tint-ai)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 22.9** — emerging · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 44.1 |
+| Contract governance | 0.0 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 5.3 |
+
+**Agent readiness 19.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 10.5** — Insurance
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tint/](https://apis.io/providers/tint/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tint: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tint/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
