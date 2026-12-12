@@ -85,6 +85,12 @@ Everything profiled for Tint is published on APIs.io rather than in this reposit
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Tint Webhooks](https://apis.io/asyncapis/tint/tint-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -102,6 +108,12 @@ Postman and Open Collection request collections.
 - [Tint Claims Programs API](https://apis.io/collections/tint/open-tint-programs-api/)
 - [Tint Claims Questionnaires API](https://apis.io/collections/tint/open-tint-questionnaires-api/)
 - [Tint Claims Quotes API](https://apis.io/collections/tint/open-tint-quotes-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Tint API Rules](https://apis.io/rules/tint/tint-rules/)
 
 #### Security (2)
 
@@ -134,23 +146,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.tint.ai)
 - [Documentation](https://docs.tint.ai)
+- [Getting started](https://docs.tint.ai/getting-started/llms.txt)
+- [Support](https://www.tint.ai/contact-support)
 - [Blog](https://www.tint.ai/blog)
+- [Security](https://www.tint.ai/platform/security)
+- [Terms of service](https://www.tint.ai/legal/terms)
+- [Privacy policy](https://www.tint.ai/legal/privacy)
 - [GitHub](https://github.com/tint-ai)
 
 ## API Evangelist rating
 
-**Kin Score 22.9** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 24.7** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 44.1 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 48.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 20.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -173,8 +190,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.5** — Insurance
+**Regulatory alignment 5.3** — Insurance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tint/](https://apis.io/providers/tint/).
 
