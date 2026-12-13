@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Tint is an embedded protection / insurance-as-a-service infrastructure provider whose Hermes platform lets tech platforms launch and operate embedded insurance programs. The Tint API v2 exposes programmatic quoting, binding, policy lifecycle management, endorsements, claims, payments, and webhooks under a single Bearer-authenticated REST surface at https://api.tint.ai/v2.
+Tint is a leading embedded protection and insurance-as-a-service platform that enables technology companies to quickly launch and manage comprehensive insurance programs through its Hermes platform, offering a unified Bearer‑authenticated REST API (v2) covering quoting, policy binding, lifecycle management, endorsements, claims handling, payments, and real‑time webhooks. provider whose Hermes platform lets tech platforms launch and operate embedded insurance programs. The Tint API v2 exposes programmatic quoting, binding, policy lifecycle management, endorsements, claims, payments, and webhooks under a single Bearer-authenticated REST surface at https://api.tint.ai/v2.
 
 **Areas:** Insurance · Embedded Insurance · Insurtech · Insurance As A Service · Protection
 
